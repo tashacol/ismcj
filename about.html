@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>آشنایی با حوزه | حوزه علمیه امام صادق (ع) جیرفت</title>
+<meta name="description" content="آشنایی با حوزه علمیه امام صادق علیه‌السلام جیرفت، اهداف، فضای تحصیلی، سطوح و مسیرهای شغلی">
+<meta name="theme-color" content="#07231c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink:#07231c;--ink-2:#0c3128;--ink-3:#12463a;--gold:#d4af37;--gold-l:#f3d57b;--gold-d:#9c7d18;
+  --cream:#f8f5ee;--white:#fff;--text-muted:#6d7c76;--radius:20px;--shadow:0 10px 30px -10px rgba(7,35,28,.3);
+  --transition:all .4s cubic-bezier(.22,.9,.28,1);
+  --pattern:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%23d4af37' stroke-width='1' stroke-opacity='0.15'%3E%3Crect x='16' y='16' width='28' height='28'/%3E%3Crect x='16' y='16' width='28' height='28' transform='rotate(45 30 30)'/%3E%3C/g%3E%3C/svg%3E");
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Vazirmatn',sans-serif;background:var(--cream);color:var(--ink);line-height:1.8;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{text-decoration:none;color:inherit}ul{list-style:none}
+
+/* Preloader, Header, Footer (Shared) */
+#preloader{position:fixed;inset:0;z-index:9999;background:linear-gradient(135deg,#07231c,#0c3128);display:flex;flex-direction:column;justify-content:center;align-items:center;transition:opacity .6s ease,visibility .6s ease}
+#preloader.hide{opacity:0;visibility:hidden}
+.loader-star{width:70px;height:70px;animation:spin 2.5s linear infinite;margin-bottom:20px}
+@keyframes spin{100%{transform:rotate(360deg)}}
+.loader-text{color:var(--gold-l);font-weight:700;font-size:1.1rem;letter-spacing:1px}
+.header{position:fixed;top:0;left:0;right:0;z-index:900;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;background:transparent;transition:var(--transition)}
+.header.scrolled{background:rgba(7,35,28,.95);backdrop-filter:blur(10px);padding:10px 20px;box-shadow:0 5px 20px rgba(0,0,0,.3);border-bottom:1px solid rgba(212,175,55,.1)}
+.header-btn{width:45px;height:45px;border-radius:12px;border:1px solid rgba(212,175,55,.4);background:rgba(212,175,55,.1);color:var(--gold-l);display:flex;justify-content:center;align-items:center;cursor:pointer;transition:var(--transition)}
+.header-btn:hover{background:rgba(212,175,55,.2)}
+.header-btn svg{width:22px;height:22px}
+.brand{text-align:center;color:var(--white)}
+.brand b{display:block;font-size:1.1rem;font-weight:800}
+.brand span{display:block;font-size:.8rem;color:rgba(255,255,255,.6)}
+.mobile-menu{position:fixed;inset:0;z-index:800;background:var(--ink);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:20px;opacity:0;visibility:hidden;transition:var(--transition);background-image:var(--pattern)}
+.mobile-menu.open{opacity:1;visibility:visible}
+.mobile-menu a{color:var(--white);font-size:1.2rem;font-weight:700;padding:10px 20px;border-bottom:1px solid rgba(212,175,55,.2);width:80%;text-align:center}
+.footer{background:var(--ink);color:rgba(255,255,255,.6);padding:50px 20px 20px;position:relative;margin-top:60px}
+.footer::before{content:'';position:absolute;inset:0;background-image:var(--pattern);background-size:60px;opacity:.3}
+.footer-content{position:relative;z-index:1;max-width:900px;margin:0 auto;display:flex;flex-direction:column;align-items:center;text-align:center}
+.footer-logo{color:var(--white);margin-bottom:20px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.footer-logo .header-btn{width:50px;height:50px}
+.footer-logo b{font-size:1.2rem}
+.footer-desc{font-size:.9rem;margin-bottom:30px;max-width:400px;line-height:1.8}
+.footer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:15px;margin-bottom:25px}
+.footer-links a{font-size:.9rem;transition:var(--transition)}
+.footer-links a:hover{color:var(--gold)}
+.footer-phone{direction:ltr;unicode-bidi:isolate;display:inline-flex;align-items:center;gap:9px;color:var(--gold-l);font-size:1rem;font-weight:700;margin:0 0 25px}
+.footer-phone svg{width:19px;height:19px;flex-shrink:0}
+.footer-bottom{position:relative;z-index:1;text-align:center;font-size:.75rem;border-top:1px solid rgba(255,255,255,.1);padding-top:20px}
+.back-to-top{position:fixed;bottom:20px;left:20px;z-index:800;width:50px;height:50px;border-radius:15px;background:linear-gradient(145deg,var(--gold-l),var(--gold));color:var(--ink);display:flex;justify-content:center;align-items:center;box-shadow:0 10px 20px -5px rgba(212,175,55,.6);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(20px);transition:var(--transition);border:0}
+.back-to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.back-to-top svg{width:24px;height:24px}
+.reveal{opacity:0;transform:translateY(30px);transition:var(--transition)}
+.reveal.in{opacity:1;transform:translateY(0)}
+
+/* Page Header */
+.page-header{background:linear-gradient(180deg,#092e24 0%,#07231c 100%);padding:140px 20px 80px;text-align:center;position:relative;overflow:hidden;color:var(--white)}
+.page-header::before{content:'';position:absolute;inset:0;background-image:var(--pattern);background-size:80px;opacity:.4;z-index:0}
+.page-header-content{position:relative;z-index:1;max-width:600px;margin:0 auto}
+.page-header h1{font-size:clamp(2rem,5vw,2.8rem);font-weight:900;margin-bottom:15px}
+.page-header p{color:rgba(255,255,255,.7);font-size:1.05rem}
+
+/* Content Styles */
+.section{padding:60px 20px}
+.container{max-width:900px;margin:0 auto}
+.section-title{text-align:center;margin-bottom:40px}
+.section-title h2{font-size:1.8rem;font-weight:900;color:var(--ink);display:inline-block;position:relative;padding-bottom:12px}
+.section-title h2::after{content:'';position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:60px;height:3px;background:var(--gold);border-radius:3px}
+
+/* Intro Card */
+.intro-card{background:var(--white);border-radius:var(--radius);padding:35px;box-shadow:0 5px 20px rgba(0,0,0,.04);border:1px solid rgba(212,175,55,.15);display:flex;justify-content:space-between;align-items:center;gap:30px;margin-bottom:60px;position:relative;overflow:hidden}
+.intro-card::before{content:'';position:absolute;top:0;right:0;width:150px;height:150px;background:radial-gradient(circle,rgba(212,175,55,.1),transparent);border-radius:50%}
+.intro-text h3{font-size:1.4rem;font-weight:800;margin-bottom:15px;color:var(--ink)}
+.intro-text p{font-size:1rem;color:var(--text-muted);margin-bottom:8px;line-height:1.9}
+.btn-channel{display:inline-flex;align-items:center;gap:10px;padding:14px 28px;border-radius:14px;background:linear-gradient(145deg,var(--gold-l),var(--gold));color:var(--ink);font-weight:800;font-size:1rem;transition:var(--transition);box-shadow:0 10px 25px -10px rgba(212,175,55,.6);white-space:nowrap}
+.btn-channel:hover{transform:translateY(-3px);box-shadow:0 15px 30px -10px rgba(212,175,55,.8)}
+.btn-channel svg{width:20px;height:20px}
+
+/* Pillars Grid */
+.pillars-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-bottom:60px}
+.pillar-card{background:var(--white);padding:30px;border-radius:var(--radius);border:1px solid rgba(212,175,55,.15);box-shadow:0 5px 15px rgba(0,0,0,.03);transition:var(--transition)}
+.pillar-card:hover{transform:translateY(-5px);box-shadow:0 15px 35px -10px rgba(7,35,28,.1);border-color:rgba(212,175,55,.4)}
+.pillar-icon{width:50px;height:50px;border-radius:14px;background:rgba(212,175,55,.1);color:var(--gold-d);display:flex;justify-content:center;align-items:center;margin-bottom:20px}
+.pillar-icon svg{width:26px;height:26px}
+.pillar-card h4{font-size:1.15rem;font-weight:800;margin-bottom:12px;color:var(--ink)}
+.pillar-card p{font-size:.95rem;color:var(--text-muted);line-height:1.9;text-align:justify}
+
+/* Life Grid */
+.life-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:60px}
+.life-card{background:var(--white);padding:30px;border-radius:var(--radius);border:1px solid rgba(212,175,55,.15);box-shadow:0 5px 15px rgba(0,0,0,.03)}
+.life-card h3{display:flex;align-items:center;gap:10px;font-size:1.15rem;font-weight:800;margin-bottom:15px;color:var(--ink)}
+.life-card h3 svg{width:22px;height:22px;color:var(--gold-d)}
+.life-card p{font-size:.95rem;color:var(--text-muted);line-height:2;text-align:justify;margin-bottom:10px}
+.life-card p:last-child{margin-bottom:0}
+.life-card b{color:var(--ink-2)}
+
+/* Accordion (FAQ) */
+.faq-list{display:grid;gap:15px;margin-bottom:60px}
+details{background:var(--white);border-radius:15px;border:1px solid rgba(212,175,55,.2);box-shadow:0 5px 15px rgba(0,0,0,.02);overflow:hidden;transition:var(--transition)}
+details[open]{box-shadow:0 10px 25px rgba(0,0,0,.06);border-color:rgba(212,175,55,.5)}
+summary{padding:20px 25px;font-weight:800;font-size:1.05rem;color:var(--ink);cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;outline:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:'+';font-size:1.5rem;color:var(--gold-d);font-weight:300;transition:var(--transition)}
+details[open] summary::after{content:'−';transform:rotate(180deg)}
+.faq-content{padding:0 25px 20px;color:var(--text-muted);font-size:.95rem;line-height:2;text-align:justify;border-top:1px solid rgba(0,0,0,.04);margin-top:5px;padding-top:15px}
+.faq-content ul{margin-top:10px;padding-right:20px;list-style-type:disc}
+.faq-content li{margin-bottom:5px}
+
+/* Career Tags */
+.career-tags{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-bottom:60px}
+.career-tags span{background:var(--white);border:1px solid rgba(212,175,55,.3);padding:10px 22px;border-radius:50px;font-size:.95rem;font-weight:700;color:var(--ink);box-shadow:0 4px 10px rgba(0,0,0,.03);transition:var(--transition)}
+.career-tags span:hover{background:var(--gold);color:var(--ink);transform:translateY(-3px);border-color:var(--gold)}
+
+/* Contact Grid */
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.contact-card{background:var(--white);padding:30px 20px;border-radius:var(--radius);text-align:center;border:1px solid rgba(212,175,55,.15);box-shadow:0 5px 15px rgba(0,0,0,.03);transition:var(--transition)}
+.contact-card:hover{transform:translateY(-5px);box-shadow:0 15px 35px -10px rgba(7,35,28,.1);border-color:rgba(212,175,55,.4)}
+.contact-icon{width:50px;height:50px;border-radius:50%;background:rgba(212,175,55,.1);color:var(--gold-d);display:flex;justify-content:center;align-items:center;margin:0 auto 15px}
+.contact-icon svg{width:24px;height:24px}
+.contact-card h4{font-size:1.1rem;font-weight:800;margin-bottom:10px;color:var(--ink)}
+.contact-card p{font-size:.9rem;color:var(--text-muted);line-height:1.8;margin-bottom:10px}
+.contact-card a{color:var(--gold-d);font-weight:800;font-size:.95rem;display:block;transition:var(--transition)}
+.contact-card a:hover{color:var(--gold)}
+
+@media(max-width:768px){
+  .header{padding:12px 15px}
+  .brand b{font-size:.95rem}
+  .intro-card{flex-direction:column;text-align:center;padding:25px 20px}
+  .pillars-grid{grid-template-columns:1fr}
+  .life-grid{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- Preloader -->
+<div id="preloader">
+  <svg class="loader-star" viewBox="0 0 100 100" fill="none" stroke="#d4af37" stroke-width="2" stroke-linejoin="round">
+    <rect x="28" y="28" width="44" height="44"/><rect x="28" y="28" width="44" height="44" transform="rotate(45 50 50)"/><circle cx="50" cy="50" r="7"/>
+  </svg>
+  <div class="loader-text">حوزه علمیه امام صادق (ع)</div>
+</div>
+
+<!-- Header -->
+<header class="header" id="header">
+  <button class="header-btn" id="menuBtn" aria-label="منو">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+  </button>
+  <div class="brand"><b>حوزه علمیه امام صادق (ع)</b><span>جیرفت</span></div>
+  <a href="index.html" class="header-btn" aria-label="خانه">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/><path d="M12 5V2"/></svg>
+  </a>
+</header>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">خانه</a>
+  <a href="about.html">آشنایی با حوزه</a>
+  <a href="courses.html">دوره‌های آموزشی</a>
+</div>
+
+<!-- Page Header -->
+<section class="page-header">
+  <div class="page-header-content reveal">
+    <h1>آشنایی با حوزه علمیه</h1>
+    <p>مسیر طلبگی، اهداف، فضای تحصیلی و مسیرهای شغلی در حوزه علمیه امام صادق علیه‌السلام جیرفت</p>
+  </div>
+</section>
+
+<div class="container section">
+
+  <!-- Acceptance Intro -->
+  <div class="intro-card reveal">
+    <div class="intro-text">
+      <h3>پذیرش حوزه علمیه جیرفت (۱۴۰۴)</h3>
+      <p>پذیرش از سال هشتم تا دیپلم</p>
+      <p>دوره‌های بلندمدت و سفیران هدایت</p>
+      <p style="margin-top:15px;font-size:0.9rem;">جهت کسب اطلاعات بیشتر و ثبت‌نام به کانال پذیرش مراجعه نمایید.</p>
+    </div>
+    <a href="https://rubika.ir/hozehjiroft" target="_blank" class="btn-channel">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      ورود به کانال پذیرش
+    </a>
+  </div>
+
+  <!-- Purpose -->
+  <div class="section-title reveal"><h2>هدف از طلبگی</h2></div>
+  <div class="pillar-card reveal" style="text-align:center;margin-bottom:60px;padding:40px;">
+    <p style="font-size:1.05rem;line-height:2.2;color:var(--ink);font-weight:500;">
+      طلبگی یعنی قدم گذاشتن در راهی که هدفش شناخت بهتر خدا، قرآن، پیامبر و شیوه‌ی درست زندگی است. طلبه کسی است که می‌خواهد با یاد گرفتن دین، هم خودش راه درست را پیدا کند و هم بتواند به بقیه کمک کند تا مسیر زندگی‌شان را درست انتخاب کنند.<br><br>
+      هدف اصلی طلبگی پرورش انسان‌هایی متفکر، با اخلاق نیکو، مسئولیت‌پذیر و در خدمت مردم است. طلبگی یعنی صدای عدالت باشیم و برای ساختنِ جامعه‌ای الهی، مهربان‌تر، عادل‌تر و زیباتر تلاش کنیم.
+    </p>
+  </div>
+
+  <!-- What We Learn -->
+  <div class="section-title reveal"><h2>در حوزه چه چیزی یاد می‌گیریم؟</h2></div>
+  <div class="pillars-grid">
+    <div class="pillar-card reveal">
+      <div class="pillar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+      <h4>جنبه علمی</h4>
+      <p>در سال‌های ابتدایی، دروسی مثل قرآن، زبان عربی، منطق، اعتقادات، احکام و اخلاق را یاد می‌گیرید. در سال‌های بعد، دروس تخصصی‌تر مثل فقه، حقوق، اصول فقه، تفسیر قرآن، تاریخ، اعتقادات، احادیث و فلسفه آموزش داده می‌شود.</p>
+    </div>
+    <div class="pillar-card reveal" style="--d:100ms">
+      <div class="pillar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+      <h4>جنبه اخلاقی و تربیتی</h4>
+      <p>حوزه فقط کلاس درس نیست؛ هدف این است که در کنار علم، روی ساختن شخصیت و داشتن اخلاق خوب هم کار شود. با الگو گرفتن از قرآن و اهل بیت (ع)، فردی با تقوا، متعهد، مهربان و با اخلاق نیکو می‌شوید.</p>
+    </div>
+    <div class="pillar-card reveal" style="--d:200ms">
+      <div class="pillar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></div>
+      <h4>جنبه پژوهشی</h4>
+      <p>حوزه کمک می‌کند تا کسانی که علاقه به نویسندگی و تحقیق در موضوعات مختلف دارند، بتوانند به اهدافشان برسند و نویسندگان و محققین خوبی شوند.</p>
+    </div>
+    <div class="pillar-card reveal" style="--d:300ms">
+      <div class="pillar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v4M8 23h8"/></svg></div>
+      <h4>جنبه تبلیغی</h4>
+      <p>یاد می‌گیرید چطور سخنرانی کنید و دین و معارف اسلامی را به روش‌های جذاب و مؤثر به دیگران منتقل کنید. همچنین روش‌های تدریس و معلمی و تبلیغ را یاد می‌گیرید.</p>
+    </div>
+  </div>
+
+  <!-- Environment -->
+  <div class="section-title reveal"><h2>فضای حوزه و برنامه‌های آن</h2></div>
+  <div class="life-grid">
+    <div class="life-card reveal">
+      <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/><path d="M12 5V2"/></svg> زندگی خوابگاهی و درس</h3>
+      <p>ما طلبه‌ها در خوابگاه زندگی می‌کنیم. اتاق‌های ما چند نفره است و مانند یک خانواده کوچک در کنار هم هستیم. به کلاس‌های درسمان «مَدرَس» می‌گوییم. شب‌ها معمولاً ساعتی را همگی در کتابخانه با هم درس می‌خوانیم که به آن «مطالعه همگانی» می‌گوییم.</p>
+      <p>پس از آن، یکی از بهترین بخش‌های روز شروع می‌شود: به گروه‌های کوچک تقسیم می‌شویم و درس‌هایی که یاد گرفتیم را برای یکدیگر توضیح می‌دهیم. به این کار <b>«مُباحِثه»</b> می‌گویند. این روش باعث می‌شود درس‌ها بسیار بهتر در ذهن ما بماند.</p>
+    </div>
+    <div class="life-card reveal" style="--d:100ms">
+      <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5Z"/><path d="M12 22V12M3 7l9 5 9-5"/></svg> برنامه‌های معنوی و مهارتی</h3>
+      <p>وقت نماز، همه با هم به نمازخانه‌ی حوزه می‌رویم و نماز را به جماعت می‌خوانیم. یک نقطه بسیار نورانی و خاص در حوزه ما، <b>مزار مطهر یک شهید گمنام</b> است. یکشنبه شب‌ها کنار مزارش جمع می‌شویم و سه‌شنبه شب‌ها هیئت هفتگی‌مان برپاست.</p>
+      <p>کلاس اخلاق هفتگی نیز داریم که یکی از اساتید اخلاق با بیانی شیوا، نکات مهم اخلاقی را یادآوری می‌کند. در کنار درس‌های اصلی، کلاس‌های مهارتی مثل آموزش تخصصی قرآن، مداحی و نویسندگی نیز برگزار می‌شود.</p>
+    </div>
+    <div class="life-card reveal" style="--d:200ms">
+      <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> تفریح و ورزش</h3>
+      <p>حوزه فقط محل درس خواندن نیست. عصرها معمولاً حدود دو ساعت با بچه‌ها والیبال بازی می‌کنیم. هر هفته نیز سانس فوتبال داریم که بسیاری از اوقات اساتید هم حضور دارند. گاهی نیز با اساتید و دوستان به استخر یا کوهنوردی می‌رویم.</p>
+      <p>رابطه ما با اساتید بسیار صمیمی است. ما فقط معلم و شاگرد نیستیم، بلکه مانند یک دوست یا برادر بزرگتر در کنارمان هستند. تقریباً هر سال نیز یک اردوی یک هفته‌ای به مشهد مقدس برگزار می‌شود.</p>
+    </div>
+    <div class="life-card reveal" style="--d:300ms">
+      <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg> سطوح تحصیلی و مدارک</h3>
+      <p><b>سطح ۱:</b> ۶ سال تحصیل، مدرک معادل فوق‌دیپلم.<br>
+      <b>سطح ۲:</b> ۸ سال تحصیل، مدرک معادل لیسانس.<br>
+      <b>سطح ۳:</b> ۱۰ سال تحصیل، مدرک معادل فوق‌لیسانس.<br>
+      <b>سطح ۴:</b> ادامه تحصیل تا اجتهاد (معادل دکتری).</p>
+      <p>با مدارک حوزه می‌توانید در تمام رشته‌های علوم انسانی دانشگاه ثبت‌نام کنید. همچنین امکان تحصیل همزمان در حوزه و مدرسه و دریافت دیپلم (در رشته علوم انسانی یا معارف) وجود دارد.</p>
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <div class="section-title reveal"><h2>سوالات متداول</h2></div>
+  <div class="faq-list reveal">
+    <details>
+      <summary>انتخاب رشته در حوزه چگونه است؟</summary>
+      <div class="faq-content">
+        شش سال اول تحصیل در حوزه، در رشته فقه و اصول انجام می‌شود. پس از اتمام سطح ۱، می‌توانید رشته تخصصی مورد علاقه خود را انتخاب کنید. رشته‌های تخصصی حوزه شامل فقه و حقوق، کلام و عقاید، فلسفه و منطق، تفسیر و علوم قرآن، اخلاق و تربیت اسلامی، مشاوره و روانشناسی، تاریخ اسلام، علوم حدیث، اقتصاد، مهدویت و سایر رشته‌ها است.
+      </div>
+    </details>
+    <details>
+      <summary>آیا پس از حوزه می‌توانم در دانشگاه ادامه تحصیل دهم؟</summary>
+      <div class="faq-content">
+        بله، با تمام مدارکی که حوزه علمیه صادر می‌کند، می‌توانید در تمام رشته‌های علوم انسانی دانشگاه ثبت‌نام کنید. به عنوان مثال، با مدرک سطح دوم (معادل لیسانس) می‌توانید برای مقطع فوق لیسانس در دانشگاه اقدام کنید.
+      </div>
+    </details>
+    <details>
+      <summary>آیا امکان تحصیل همزمان در حوزه و مدرسه وجود دارد؟</summary>
+      <div class="faq-content">
+        بله، اما دارای شرایط خاصی است که باید از مسئولین مربوطه استعلام شود. همچنین می‌توانید پس از اتمام پایه پنجم، دروس حوزه را با مدرسه تطبیق داده و در سال آخر امتحان داده و دیپلم اخذ کنید (فقط در رشته علوم انسانی یا معارف).
+      </div>
+    </details>
+  </div>
+
+  <!-- Careers -->
+  <div class="section-title reveal"><h2>مسیرهای شغلی پس از تحصیل</h2></div>
+  <p class="reveal" style="text-align:center;color:var(--text-muted);margin-bottom:30px;">پس از پایان تحصیلات حوزوی، با توجه به علاقه و استعداد خود، فرصت‌های شغلی متنوعی پیش روی شماست:</p>
+  <div class="career-tags reveal">
+    <span>استادی حوزه علمیه</span>
+    <span>استادی دانشگاه</span>
+    <span>معلمی و آموزش و پرورش</span>
+    <span>نمایندگی ولی فقیه</span>
+    <span>مشاوره و روانشناسی</span>
+    <span>قضاوت</span>
+    <span>وکالت</span>
+    <span>مدیریت فرهنگی</span>
+    <span>پژوهش و نویسندگی</span>
+    <span>تبلیغ و فعالیت‌های فرهنگی</span>
+  </div>
+
+  <!-- Contact -->
+  <div class="section-title reveal"><h2>راه‌های ارتباطی و آدرس</h2></div>
+  <div class="contact-grid">
+    <div class="contact-card reveal">
+      <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+      <h4>آدرس حوزه علمیه</h4>
+      <p>جیرفت، چهارراه مسجدالرسول، ابتدای خیابان استقلال</p>
+      <a href="https://balad.ir/search/حوزه%20علمیه%20امام%20صادق%20جیرفت" target="_blank">مشاهده در نقشه بلد</a>
+    </div>
+    <div class="contact-card reveal" style="--d:100ms">
+      <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg></div>
+      <h4>تلفن تماس</h4>
+      <p>پذیرش و روابط عمومی</p>
+      <a href="tel:09127509348" dir="ltr">۰۹۱۲۷۵۰۹۳۴۸</a>
+      <a href="tel:03443316025" dir="ltr">۰۳۴-۴۳۳۱۶۰۲۵</a>
+    </div>
+    <div class="contact-card reveal" style="--d:200ms">
+      <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div>
+      <h4>شبکه‌های اجتماعی</h4>
+      <p>کانال پذیرش حوزه جیرفت</p>
+      <a href="https://rubika.ir/hozehjiroft" target="_blank">rubika.ir/hozehjiroft</a>
+    </div>
+  </div>
+
+</div>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-content">
+    <div class="footer-logo"><div class="header-btn" style="cursor:default"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/><path d="M12 5V2"/></svg></div><b>حوزه علمیه امام صادق (ع)</b></div>
+    <p class="footer-desc">پایگاه رسمی اطلاع‌رسانی حوزه علمیه امام صادق علیه‌السلام جیرفت؛ نشر معارف اهل بیت علیهم‌السلام و تربیت طلاب اندیشمند.</p>
+    <div class="footer-links"><a href="index.html">خانه</a><a href="about.html">آشنایی با حوزه</a><a href="courses.html">دوره‌ها</a></div>
+    <a class="footer-phone" href="tel:+983443316025" aria-label="تماس با شماره 03443316025"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 3.09 5.18 2 2 0 0 1 5.07 3h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.62 2.64a2 2 0 0 1-.45 2.11L9 10.71a16 16 0 0 0 4.29 4.29l1.24-1.24a2 2 0 0 1 2.11-.45c.86.29 1.74.5 2.64.62A2 2 0 0 1 22 16.92z"/></svg><span dir="ltr">034 4331 6025</span></a>
+    <div class="footer-bottom">&copy; ۱۴۰۴ — تمامی حقوق برای حوزه علمیه امام صادق (ع) جیرفت محفوظ است.</div>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="بازگشت به بالا"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+<script>
+window.addEventListener('load',()=>{setTimeout(()=>{document.getElementById('preloader').classList.add('hide');document.querySelectorAll('.reveal').forEach(el=>{if(el.getBoundingClientRect().top<window.innerHeight)el.classList.add('in')})},800)});
+const header=document.getElementById('header');const backToTop=document.getElementById('backToTop');
+window.addEventListener('scroll',()=>{if(window.scrollY>50)header.classList.add('scrolled');else header.classList.remove('scrolled');if(window.scrollY>500)backToTop.classList.add('show');else backToTop.classList.remove('show')});
+backToTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+const menuBtn=document.getElementById('menuBtn');const mobileMenu=document.getElementById('mobileMenu');
+menuBtn.addEventListener('click',()=>mobileMenu.classList.toggle('open'));
+mobileMenu.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>mobileMenu.classList.remove('open')));
+const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('in');observer.unobserve(entry.target)}})},{threshold:.1,rootMargin:"0px 0px -50px 0px"});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
