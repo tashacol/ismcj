@@ -1,180 +1,199 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <title>حوزه علمیه امام صادق (ع) جیرفت</title>
 <meta name="description" content="پایگاه رسمی اطلاع‌رسانی حوزه علمیه امام صادق علیه‌السلام جیرفت">
-<meta name="theme-color" content="#07231c">
+<meta name="theme-color" content="#fdfbf7">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
 <style>
 :root {
-  --ink:#07231c;--ink-2:#0c3128;--ink-3:#12463a;--gold:#d4af37;--gold-l:#f3d57b;--gold-d:#9c7d18;
-  --cream:#f8f5ee;--white:#fff;--text-muted:#6d7c76;--radius:20px;--shadow:0 10px 30px -10px rgba(7,35,28,.3);
+  --ink:#1a3028;           /* سبز زمردی تیره برای متون */
+  --ink-light:#4a5c56;     /* سبز خاکستری برای متن‌های فرعی */
+  --emerald:#1e5a48;       /* رنگ اصلی برند */
+  --gold:#cda857;          /* طلایی لوکس */
+  --gold-light:#f1e3b5;
+  --bg-body:#fdfbf7;       /* پس‌زمینه کرمی روشن */
+  --bg-card:rgba(255, 255, 255, 0.95);
+  --radius:20px;
+  --shadow:0 10px 30px -10px rgba(0,0,0,0.08);
   --transition:all .4s cubic-bezier(.22,.9,.28,1);
-  --pattern:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%23d4af37' stroke-width='1' stroke-opacity='0.15'%3E%3Crect x='16' y='16' width='28' height='28'/%3E%3Crect x='16' y='16' width='28' height='28' transform='rotate(45 30 30)'/%3E%3C/g%3E%3C/svg%3E");
+  --pattern:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%231e5a48' stroke-width='1' stroke-opacity='0.08'%3E%3Crect x='16' y='16' width='28' height='28'/%3E%3Crect x='16' y='16' width='28' height='28' transform='rotate(45 30 30)'/%3E%3C/g%3E%3C/svg%3E");
 }
+
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{font-family:'Vazirmatn',sans-serif;background:var(--cream);color:var(--ink);line-height:1.8;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body{font-family:'Vazirmatn',sans-serif;background:var(--bg-body);color:var(--ink);line-height:1.8;overflow-x:hidden;-webkit-font-smoothing:antialiased}
 a{text-decoration:none;color:inherit}ul{list-style:none}
+
 /* Preloader */
-#preloader{position:fixed;inset:0;z-index:9999;background:linear-gradient(135deg,#07231c,#0c3128);display:flex;flex-direction:column;justify-content:center;align-items:center;transition:opacity .6s ease,visibility .6s ease}
+#preloader{position:fixed;inset:0;z-index:9999;background:var(--bg-body);display:flex;flex-direction:column;justify-content:center;align-items:center;transition:opacity .6s ease,visibility .6s ease}
 #preloader.hide{opacity:0;visibility:hidden}
 .loader-star{width:70px;height:70px;animation:spin 2.5s linear infinite;margin-bottom:20px}
 @keyframes spin{100%{transform:rotate(360deg)}}
-.loader-text{color:var(--gold-l);font-weight:700;font-size:1.1rem;letter-spacing:1px}
+.loader-text{color:var(--emerald);font-weight:800;font-size:1.1rem;letter-spacing:1px}
+
 /* Header */
-.header{position:fixed;top:0;left:0;right:0;z-index:900;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;background:transparent;transition:var(--transition)}
-.header.scrolled{background:rgba(7,35,28,.95);backdrop-filter:blur(10px);padding:10px 20px;box-shadow:0 5px 20px rgba(0,0,0,.3);border-bottom:1px solid rgba(212,175,55,.1)}
-.header-btn{width:45px;height:45px;border-radius:12px;border:1px solid rgba(212,175,55,.4);background:rgba(212,175,55,.1);color:var(--gold-l);display:flex;justify-content:center;align-items:center;cursor:pointer;transition:var(--transition)}
-.header-btn:hover{background:rgba(212,175,55,.2)}
+.header{position:fixed;top:0;left:0;right:0;z-index:900;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;background:rgba(253,251,247,0.85);backdrop-filter:blur(10px);transition:var(--transition);border-bottom:1px solid rgba(0,0,0,0.03)}
+.header.scrolled{background:rgba(253,251,247,0.98);padding:10px 20px;box-shadow:0 5px 20px rgba(0,0,0,0.05)}
+.header-btn{width:45px;height:45px;border-radius:12px;border:1px solid rgba(30,90,72,0.15);background:rgba(30,90,72,0.05);color:var(--emerald);display:flex;justify-content:center;align-items:center;cursor:pointer;transition:var(--transition)}
+.header-btn:hover{background:rgba(30,90,72,0.1);transform:translateY(-2px)}
 .header-btn svg{width:22px;height:22px}
-.brand{text-align:center;color:var(--white)}
-.brand b{display:block;font-size:1.1rem;font-weight:800}
-.brand span{display:block;font-size:.8rem;color:rgba(255,255,255,.6)}
+.brand{text-align:center;color:var(--ink)}
+.brand b{display:block;font-size:1.1rem;font-weight:900;color:var(--emerald)}
+.brand span{display:block;font-size:.8rem;color:var(--ink-light);font-weight:500}
+
 /* Mobile menu */
-.mobile-menu{position:fixed;inset:0;z-index:800;background:var(--ink);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:20px;opacity:0;visibility:hidden;transition:var(--transition);background-image:var(--pattern)}
+.mobile-menu{position:fixed;inset:0;z-index:800;background:var(--bg-body);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:20px;opacity:0;visibility:hidden;transition:var(--transition);background-image:var(--pattern)}
 .mobile-menu.open{opacity:1;visibility:visible}
-.mobile-menu a{color:var(--white);font-size:1.2rem;font-weight:700;padding:10px 20px;border-bottom:1px solid rgba(212,175,55,.2);width:80%;text-align:center}
-/* Hero */
-.hero{min-height:100vh;background:linear-gradient(180deg,#092e24 0%,#07231c 100%);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:100px 20px 60px;position:relative;overflow:hidden;color:var(--white)}
+.mobile-menu a{color:var(--emerald);font-size:1.2rem;font-weight:800;padding:10px 20px;border-bottom:1px solid rgba(30,90,72,0.1);width:80%;text-align:center}
+
+/* Hero - استفاده از عکس شهید گمنام با لایه روشن */
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:100px 20px 60px;position:relative;overflow:hidden;
+  /* لایه محوکننده روی تصویر شهید گمنام برای خوانایی متن */
+  background-image:linear-gradient(to bottom, rgba(253,251,247,0.75), rgba(253,251,247,0.98)), url('shahid.jpg');
+  background-size:cover; background-position:center; color:var(--ink);}
 .hero::before{content:'';position:absolute;inset:0;background-image:var(--pattern);background-size:80px;opacity:.6;z-index:0}
-.hero-arch{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:90%;max-width:500px;height:70%;border:1px solid rgba(212,175,55,.2);border-bottom:none;border-radius:50% 50% 0 0 / 60% 60% 0 0;z-index:0}
-.hero-content{position:relative;z-index:1}
-.hero-badge{display:inline-flex;align-items:center;gap:8px;padding:8px 20px;border-radius:50px;background:rgba(212,175,55,.1);border:1px solid rgba(212,175,55,.3);color:var(--gold-l);font-size:.85rem;margin-bottom:25px}
+.hero-arch{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:90%;max-width:500px;height:70%;border:1px solid rgba(205,168,87,0.3);border-bottom:none;border-radius:50% 50% 0 0 / 60% 60% 0 0;z-index:0}
+.hero-content{position:relative;z-index:1;max-width:700px}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;padding:8px 20px;border-radius:50px;background:rgba(205,168,87,0.15);border:1px solid rgba(205,168,87,0.4);color:var(--emerald);font-size:.85rem;font-weight:700;margin-bottom:25px}
 .hero-badge::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px var(--gold)}
-.hero h1{font-size:clamp(2rem,6vw,3rem);font-weight:900;line-height:1.4;margin-bottom:10px}
-.hero h1 span{color:var(--gold-l);display:block}
-.hero-sub{color:rgba(255,255,255,.7);font-size:.95rem;margin-bottom:0}
-.hero-scroll{margin:35px auto 0;display:flex;flex-direction:column;align-items:center;gap:9px;color:var(--gold-l);font-size:.88rem}
-.hero-scroll-icon{width:48px;height:48px;border-radius:50%;border:1px solid rgba(212,175,55,.55);background:rgba(212,175,55,.1);display:flex;align-items:center;justify-content:center;animation:scrollPulse 1.8s infinite}
-.hero-scroll-icon svg{width:23px;height:23px}
-@keyframes scrollPulse{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
-/* Links section */
-.links-section{padding:60px 20px;background:var(--cream)}
+.hero h1{font-size:clamp(2rem,6vw,3.5rem);font-weight:900;line-height:1.4;margin-bottom:10px;color:var(--ink)}
+.hero h1 span{color:var(--emerald);display:block}
+.hero-sub{color:var(--ink-light);font-size:1.1rem;margin-bottom:40px;font-weight:500}
+.hero-actions{display:flex;flex-direction:column;gap:15px;width:100%;max-width:320px;margin:0 auto}
+
+/* Buttons */
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;padding:15px;border-radius:15px;font-size:1rem;font-weight:800;transition:var(--transition);border:none;cursor:pointer}
+.btn svg{width:20px;height:20px}
+.btn-gold{background:linear-gradient(145deg,var(--gold),#b8953e);color:#fff;box-shadow:0 10px 25px -10px rgba(205,168,87,.6)}
+.btn-gold:hover{transform:translateY(-3px);box-shadow:0 15px 30px -10px rgba(205,168,87,.8)}
+.btn-outline{background:var(--white);border:1px solid rgba(30,90,72,0.2);color:var(--emerald);box-shadow:0 4px 15px rgba(0,0,0,0.03)}
+.btn-outline:hover{background:var(--bg-body);border-color:var(--emerald);transform:translateY(-3px)}
+
+/* Links section (Bento Grid) */
+.links-section{padding:60px 20px;background:var(--bg-body)}
 .section-header{text-align:center;margin-bottom:40px}
-.section-header h2{font-size:1.5rem;font-weight:800;color:var(--ink)}
-.section-header p{font-size:.9rem;color:var(--text-muted);margin-top:8px}
+.section-header h2{font-size:1.6rem;font-weight:900;color:var(--emerald)}
+.section-header p{font-size:.95rem;color:var(--ink-light);margin-top:8px}
+
 .bento-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px;max-width:900px;margin:0 auto}
-.bento-item{position:relative;border-radius:var(--radius);background:linear-gradient(135deg,#0a2e24,#07231c);border:1px solid rgba(212,175,55,.2);padding:20px;display:flex;flex-direction:column;justify-content:space-between;min-height:140px;overflow:hidden;transition:var(--transition);cursor:pointer}
-.bento-item::before{content:'';position:absolute;inset:0;background-image:var(--pattern);background-size:60px;opacity:.5;z-index:0;transition:var(--transition)}
-.bento-item:hover{transform:translateY(-5px);border-color:var(--gold);box-shadow:0 15px 30px -10px rgba(7,35,28,.5)}
-.bento-item:hover::before{opacity:.8;transform:scale(1.1)}
-.bento-content{position:relative;z-index:1;height:100%;display:flex;flex-direction:column;justify-content:space-between}
-.bento-icon{color:var(--gold-l);margin-bottom:15px}
-.bento-icon svg{width:35px;height:35px}
-.bento-item{padding:20px;min-height:140px}
-.bento-tall{min-height:0}
-.bento-wide{min-height:120px}
+.bento-item{position:relative;border-radius:var(--radius);border:1px solid rgba(30,90,72,0.1);padding:25px 20px;display:flex;flex-direction:column;justify-content:space-between;min-height:160px;overflow:hidden;transition:var(--transition);cursor:pointer;background-color:#fff;}
+/* لایه سفید شفاف روی عکس‌های پس‌زمینه کارت‌ها */
+.bento-item::before{content:'';position:absolute;inset:0;background:linear-gradient(to bottom right, rgba(255,255,255,0.85), rgba(255,255,255,0.95));z-index:1;transition:var(--transition)}
+.bento-item:hover{transform:translateY(-5px);border-color:var(--gold);box-shadow:0 15px 35px -10px rgba(30,90,72,0.15)}
+.bento-item:hover::before{background:linear-gradient(to bottom right, rgba(255,255,255,0.75), rgba(255,255,255,0.9))}
+.bento-content{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:space-between}
+.bento-icon{color:var(--emerald);margin-bottom:15px;background:rgba(30,90,72,0.08);width:50px;height:50px;border-radius:12px;display:flex;align-items:center;justify-content:center;transition:var(--transition)}
+.bento-item:hover .bento-icon{background:var(--emerald);color:#fff}
+.bento-icon svg{width:26px;height:26px}
+.bento-text{color:var(--ink)}
+.bento-text h3{font-size:1.1rem;font-weight:900;margin-bottom:5px;color:var(--ink)}
+.bento-text span{font-size:.8rem;color:var(--ink-light);font-weight:500}
+.bento-tall{grid-row:span 2}
+.bento-wide{grid-column:span 2;min-height:130px}
 .bento-wide .bento-content{flex-direction:row;align-items:center;justify-content:space-between}
 .bento-wide .bento-icon{margin-bottom:0}
 .bento-wide .bento-text{text-align:left}
-.hero-sub{margin-top:0;margin-bottom:40px}
-.hero-actions{display:flex;flex-direction:column;gap:15px;width:100%;max-width:320px;margin:0 auto}
-.btn{display:flex;align-items:center;justify-content:center;gap:10px;padding:15px;border-radius:15px;font-size:1rem;font-weight:700;transition:var(--transition)}
-.btn svg{width:20px;height:20px}
-.btn-gold{background:linear-gradient(145deg,var(--gold-l),var(--gold));color:var(--ink);box-shadow:0 10px 25px -10px rgba(212,175,55,.8)}
-.btn-gold:hover{transform:translateY(-3px)}
-.btn-outline{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.2);color:var(--white);backdrop-filter:blur(5px)}
-.btn-outline:hover{background:rgba(255,255,255,.1);border-color:var(--gold)}
-.bento-text{color:var(--white)}
-.bento-text h3{font-size:1rem;font-weight:700;margin-bottom:5px}
-.bento-text span{font-size:.75rem;color:rgba(255,255,255,.6)}
-.bento-tall{grid-row:span 2}
-.bento-wide{grid-column:span 2;min-height:120px}
-.bento-wide .bento-content{flex-direction:row;align-items:center;justify-content:space-between}
-.bento-wide .bento-text{text-align:left}
-/* کارت نشریه: متن زیر آیکون */
-.bento-magazine .bento-content{flex-direction:column;align-items:flex-start;justify-content:flex-end}
-.bento-magazine .bento-icon{margin-bottom:15px}
-.bento-magazine .bento-text{text-align:right}
+
+/* اختصاص عکس‌ها به کارت‌ها (به همراه استایل درون خطی در HTML) */
+.bg-kelas { background-image: url('Kelas.jpg'); background-size: cover; background-position: center; }
+.bg-hayat { background-image: url('hayat.jpg'); background-size: cover; background-position: center; }
+.bg-shahid { background-image: url('shahid.jpg'); background-size: cover; background-position: center; }
+
 /* Magazine */
-.magazine-section{padding:60px 20px;background:var(--white);text-align:center}
-.magazine-title h2{font-size:1.5rem;font-weight:900;color:var(--ink);margin-bottom:10px}
-.magazine-title p{font-size:.9rem;color:var(--text-muted);margin-bottom:40px}
+.magazine-section{padding:80px 20px;background:var(--white);text-align:center;border-top:1px solid rgba(0,0,0,0.03);border-bottom:1px solid rgba(0,0,0,0.03)}
+.magazine-title h2{font-size:1.6rem;font-weight:900;color:var(--emerald);margin-bottom:10px}
+.magazine-title p{font-size:.95rem;color:var(--ink-light);margin-bottom:40px}
 .book-container{perspective:1000px;max-width:260px;margin:0 auto 40px}
-.book{width:100%;aspect-ratio:3/4;background:linear-gradient(135deg,#0a2e24,#07231c);border-radius:5px 15px 15px 5px;border:1px solid rgba(212,175,55,.4);box-shadow:-15px 20px 40px -10px rgba(0,0,0,.4),inset 0 0 20px rgba(0,0,0,.5);position:relative;overflow:hidden;transform:rotateY(-15deg) rotateX(5deg);transition:var(--transition);display:flex;flex-direction:column;justify-content:space-between;padding:30px 20px}
+.book{width:100%;aspect-ratio:3/4;background:linear-gradient(135deg,var(--emerald),#0c3128);border-radius:5px 15px 15px 5px;border:1px solid rgba(205,168,87,.5);box-shadow:-15px 20px 40px -10px rgba(0,0,0,.15),inset 0 0 20px rgba(0,0,0,.3);position:relative;overflow:hidden;transform:rotateY(-15deg) rotateX(5deg);transition:var(--transition);display:flex;flex-direction:column;justify-content:space-between;padding:30px 20px}
 .book:hover{transform:rotateY(-5deg) rotateX(0deg) translateY(-10px)}
-.book::before{content:'';position:absolute;inset:0;background-image:var(--pattern);background-size:50px;opacity:.4;z-index:0}
-.book::after{content:'';position:absolute;top:0;bottom:0;right:0;width:12px;background:linear-gradient(90deg,rgba(0,0,0,.6),transparent);z-index:1}
+.book::before{content:'';position:absolute;inset:0;background-image:var(--pattern);background-size:50px;opacity:.3;z-index:0}
+.book::after{content:'';position:absolute;top:0;bottom:0;right:0;width:12px;background:linear-gradient(90deg,rgba(0,0,0,.4),transparent);z-index:1}
 .book-content{position:relative;z-index:2;color:var(--white)}
-.book-top small{color:var(--gold-l);font-size:.7rem;letter-spacing:1px;display:block;margin-bottom:10px}
-.book-top h3{font-size:1.65rem;font-weight:900;margin-bottom:8px}
+.book-top small{color:var(--gold-light);font-size:.7rem;letter-spacing:1px;display:block;margin-bottom:10px}
+.book-top h3{font-size:1.65rem;font-weight:900;margin-bottom:8px;color:#fff}
 .book-divider{width:40px;height:1px;background:var(--gold);margin:0 auto 15px}
-.book-top span{font-size:.78rem;color:rgba(255,255,255,.78);display:block;line-height:1.7}
+.book-top span{font-size:.78rem;color:rgba(255,255,255,.8);display:block;line-height:1.7}
 .book-center{display:flex;justify-content:center;margin:20px 0}
-.book-center svg{width:46px;height:46px;color:var(--gold-l)}
-.book-bottom{display:flex;flex-direction:column;gap:4px;align-items:center;font-size:.72rem;color:rgba(255,255,255,.65);border-top:1px solid rgba(212,175,55,.2);padding-top:10px}
-.magazine-note{max-width:520px;margin:0 auto 25px;color:var(--text-muted);font-size:.9rem}
+.book-center svg{width:46px;height:46px;color:var(--gold-light)}
+.book-bottom{display:flex;flex-direction:column;gap:4px;align-items:center;font-size:.72rem;color:rgba(255,255,255,.7);border-top:1px solid rgba(255,255,255,.15);padding-top:10px}
+.magazine-note{max-width:520px;margin:0 auto 25px;color:var(--ink-light);font-size:.95rem;font-weight:500}
+
 /* Gallery */
-.gallery-section{padding:60px 20px;background:var(--white)}
-.gallery-section .section-header{margin-bottom:30px}
+.gallery-section{padding:80px 20px;background:var(--bg-body)}
 .gallery-grid{max-width:900px;margin:0 auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
-.gallery-card{position:relative;overflow:hidden;border-radius:var(--radius);min-height:180px;background:#31584e}
-.gallery-card:first-child{grid-column:1/-1;min-height:240px}
+.gallery-card{position:relative;overflow:hidden;border-radius:var(--radius);min-height:200px;background:#e9ece9;box-shadow:0 5px 15px rgba(0,0,0,0.05)}
+.gallery-card:first-child{grid-column:1/-1;min-height:280px}
 .gallery-card img{width:100%;height:100%;min-height:inherit;position:absolute;inset:0;object-fit:cover;display:block;transition:transform .5s ease}
 .gallery-card:hover img{transform:scale(1.04)}
-.gallery-card::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(0,0,0,.58));pointer-events:none}
-.gallery-card figcaption{position:absolute;z-index:2;bottom:18px;right:20px;color:#fff;font-size:1rem;font-weight:800;text-shadow:0 2px 6px rgba(0,0,0,.3)}
+.gallery-card::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(0,0,0,.6));pointer-events:none}
+.gallery-card figcaption{position:absolute;z-index:2;bottom:18px;right:20px;color:#fff;font-size:1.1rem;font-weight:800;text-shadow:0 2px 6px rgba(0,0,0,.4)}
 .gallery-card img[src=""],.gallery-card img:not([src]){display:none}
-.gallery-card .image-placeholder{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.75);font-size:.9rem;background:linear-gradient(135deg,#31584e,#183b32);text-align:center;padding:15px}
+.gallery-card .image-placeholder{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--ink-light);font-size:.9rem;background:#e9ece9;text-align:center;padding:15px;font-weight:600}
 .gallery-card img[src]:not([src=""])~.image-placeholder{display:none}
+
 /* Map */
-.map-section{padding:60px 20px;background:var(--cream)}
-.map-card{background:linear-gradient(135deg,#0a2e24,#07231c);border-radius:var(--radius);border:1px solid rgba(212,175,55,.3);padding:40px 20px;text-align:center;position:relative;overflow:hidden;max-width:600px;margin:0 auto;box-shadow:var(--shadow)}
+.map-section{padding:60px 20px;background:var(--white)}
+.map-card{background:var(--bg-body);border-radius:var(--radius);border:1px solid rgba(30,90,72,.15);padding:40px 20px;text-align:center;position:relative;overflow:hidden;max-width:600px;margin:0 auto;box-shadow:var(--shadow)}
 .map-card::before{content:'';position:absolute;inset:0;background-image:var(--pattern);background-size:60px;opacity:.5}
-.map-pin-icon{position:relative;z-index:1;width:70px;height:70px;margin:0 auto 20px;background:var(--gold);border-radius:50%;display:flex;justify-content:center;align-items:center;box-shadow:0 0 0 10px rgba(212,175,55,.15),0 0 0 20px rgba(212,175,55,.05);animation:bounce 2s infinite}
+.map-pin-icon{position:relative;z-index:1;width:70px;height:70px;margin:0 auto 20px;background:var(--gold);border-radius:50%;display:flex;justify-content:center;align-items:center;box-shadow:0 0 0 10px rgba(205,168,87,.15),0 0 0 20px rgba(205,168,87,.05);animation:bounce 2s infinite}
 @keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
-.map-pin-icon svg{width:35px;height:35px;color:var(--ink)}
-.map-card h3{position:relative;z-index:1;color:var(--white);font-size:1.3rem;margin-bottom:10px}
-.map-card p{position:relative;z-index:1;color:rgba(255,255,255,.7);font-size:.9rem;margin-bottom:30px}
+.map-pin-icon svg{width:35px;height:35px;color:#fff}
+.map-card h3{position:relative;z-index:1;color:var(--emerald);font-size:1.3rem;margin-bottom:10px;font-weight:900}
+.map-card p{position:relative;z-index:1;color:var(--ink-light);font-size:.95rem;margin-bottom:30px;font-weight:500}
 .map-card .btn{max-width:250px;margin:0 auto;position:relative;z-index:1}
-.btn{display:flex;align-items:center;justify-content:center;gap:10px;padding:16px;border-radius:15px;font-size:1rem;font-weight:700;transition:var(--transition)}
-.btn svg{width:20px;height:20px}
-.btn-gold{background:linear-gradient(145deg,var(--gold-l),var(--gold));color:var(--ink);box-shadow:0 10px 25px -10px rgba(212,175,55,.8)}
-.btn-gold:hover{transform:translateY(-3px);box-shadow:0 15px 30px -10px rgba(212,175,55,1)}
+
 /* Footer */
-.footer{background:var(--ink);color:rgba(255,255,255,.6);padding:50px 20px 20px;position:relative}
-.footer::before{content:'';position:absolute;inset:0;background-image:var(--pattern);background-size:60px;opacity:.3}
+.footer{background:var(--emerald);color:rgba(255,255,255,.7);padding:60px 20px 20px;position:relative}
+.footer::before{content:'';position:absolute;inset:0;background-image:var(--pattern);background-size:60px;opacity:.1}
 .footer-content{position:relative;z-index:1;max-width:900px;margin:0 auto;display:flex;flex-direction:column;align-items:center;text-align:center}
-.footer-logo{color:var(--white);margin-bottom:20px;display:flex;flex-direction:column;align-items:center;gap:10px}
-.footer-logo .header-btn{width:50px;height:50px}
-.footer-logo b{font-size:1.2rem}
-.footer-desc{font-size:.9rem;margin-bottom:30px;max-width:400px;line-height:1.8}
-.footer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:15px;margin-bottom:25px}
-.footer-links a{font-size:.9rem;transition:var(--transition)}
-.footer-links a:hover{color:var(--gold)}
-.footer-phone{direction:ltr;unicode-bidi:isolate;display:inline-flex;align-items:center;gap:9px;color:var(--gold-l);font-size:1rem;font-weight:700;margin:0 0 25px}
-.footer-phone svg{width:19px;height:19px;flex-shrink:0}
-.footer-bottom{position:relative;z-index:1;text-align:center;font-size:.75rem;border-top:1px solid rgba(255,255,255,.1);padding-top:20px}
+.footer-logo{color:#fff;margin-bottom:20px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.footer-logo .header-btn{width:50px;height:50px;border-color:rgba(255,255,255,.3);background:rgba(255,255,255,.1);color:var(--gold-light)}
+.footer-logo b{font-size:1.3rem;font-weight:900}
+.footer-desc{font-size:.95rem;margin-bottom:30px;max-width:450px;line-height:1.9;color:rgba(255,255,255,.8)}
+.footer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;margin-bottom:30px}
+.footer-links a{font-size:.95rem;transition:var(--transition);color:#fff;font-weight:600;opacity:0.8}
+.footer-links a:hover{color:var(--gold-light);opacity:1;transform:translateY(-2px)}
+.footer-phone{direction:ltr;unicode-bidi:isolate;display:inline-flex;align-items:center;gap:9px;color:var(--gold-light);font-size:1.1rem;font-weight:800;margin:0 0 25px;background:rgba(0,0,0,0.2);padding:10px 20px;border-radius:50px}
+.footer-phone svg{width:20px;height:20px;flex-shrink:0}
+.footer-bottom{position:relative;z-index:1;text-align:center;font-size:.8rem;border-top:1px solid rgba(255,255,255,.15);padding-top:20px;color:rgba(255,255,255,.6)}
+
 /* Back to top */
-.back-to-top{position:fixed;bottom:20px;left:20px;z-index:800;width:50px;height:50px;border-radius:15px;background:linear-gradient(145deg,var(--gold-l),var(--gold));color:var(--ink);display:flex;justify-content:center;align-items:center;box-shadow:0 10px 20px -5px rgba(212,175,55,.6);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(20px);transition:var(--transition);border:0}
+.back-to-top{position:fixed;bottom:20px;left:20px;z-index:800;width:50px;height:50px;border-radius:15px;background:linear-gradient(145deg,var(--gold-light),var(--gold));color:var(--ink);display:flex;justify-content:center;align-items:center;box-shadow:0 10px 25px -5px rgba(205,168,87,.6);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(20px);transition:var(--transition);border:0}
 .back-to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
 .back-to-top svg{width:24px;height:24px}
+
 /* Reveal */
 .reveal{opacity:0;transform:translateY(30px);transition:var(--transition)}
 .reveal.in{opacity:1;transform:translateY(0)}
+
 @media(max-width:480px){
   .header{padding:12px 15px}
   .brand b{font-size:.95rem}
-  .gallery-card:first-child{min-height:210px}
-  .gallery-card{min-height:155px}
-  .gallery-card figcaption{right:15px;bottom:14px;font-size:.9rem}
+  .gallery-card:first-child{min-height:220px}
+  .gallery-card{min-height:160px}
+  .gallery-card figcaption{right:15px;bottom:14px;font-size:1rem}
+  .bento-item{min-height:140px;padding:20px 15px}
+  .bento-text h3{font-size:1rem}
   .book{padding:25px 16px}
+  .hero-actions{flex-direction:row; flex-wrap:wrap;}
+  .btn{flex:1; min-width:130px;}
 }
 </style>
 </head>
 <body>
 <!-- Preloader -->
 <div id="preloader">
-  <svg class="loader-star" viewBox="0 0 100 100" fill="none" stroke="#d4af37" stroke-width="2" stroke-linejoin="round">
+  <svg class="loader-star" viewBox="0 0 100 100" fill="none" stroke="#cda857" stroke-width="2" stroke-linejoin="round">
     <rect x="28" y="28" width="44" height="44"/><rect x="28" y="28" width="44" height="44" transform="rotate(45 50 50)"/><circle cx="50" cy="50" r="7"/>
   </svg>
   <div class="loader-text">حوزه علمیه امام صادق (ع)</div>
 </div>
+
 <!-- Header -->
 <header class="header" id="header">
   <button class="header-btn" id="menuBtn" aria-label="منو">
@@ -182,9 +201,10 @@ a{text-decoration:none;color:inherit}ul{list-style:none}
   </button>
   <div class="brand"><b>حوزه علمیه امام صادق (ع)</b><span>جیرفت</span></div>
   <a href="index.html" class="header-btn" aria-label="خانه">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/><path d="M12 5V2"/></svg>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/><path d="M12 5V2"/></svg>
   </a>
 </header>
+
 <!-- Mobile menu -->
 <div class="mobile-menu" id="mobileMenu">
   <a href="index.html">خانه</a>
@@ -194,6 +214,7 @@ a{text-decoration:none;color:inherit}ul{list-style:none}
   <a href="#gallery">تصاویر</a>
   <a href="https://paziresh.ismc.ir/" target="_blank">پذیرش</a>
 </div>
+
 <!-- Hero -->
 <section class="hero" id="home">
   <div class="hero-arch"></div>
@@ -213,47 +234,75 @@ a{text-decoration:none;color:inherit}ul{list-style:none}
     </div>
   </div>
 </section>
+
 <!-- Quick links -->
 <section class="links-section" id="links">
   <div class="section-header reveal"><h2>دسترسی سریع</h2><p>خدمات و بخش‌های حوزه علمیه</p></div>
   <div class="bento-grid">
-    <!-- دوره‌ها -->
-    <a href="courses.html" class="bento-item reveal">
-      <div class="bento-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
-      <div class="bento-content"><div class="bento-text"><h3>دوره‌ها</h3><span>آموزش</span></div></div>
+    
+    <!-- دوره‌ها (عکس کلاس) -->
+    <a href="courses.html" class="bento-item bg-kelas reveal">
+      <div class="bento-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      </div>
+      <div class="bento-content">
+        <div class="bento-text"><h3>دوره‌ها</h3><span>آموزش و کارگاه‌ها</span></div>
+      </div>
     </a>
     
-    <!-- آشنایی با حوزه -->
-    <a href="about.html" class="bento-item bento-tall reveal" style="--d:100ms">
-      <div class="bento-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-5h6v5"/></svg></div>
-      <div class="bento-content"><div class="bento-text"><h3>آشنایی با حوزه</h3><span>معرفی حوزه علمیه</span></div></div>
+    <!-- آشنایی با حوزه (عکس حیاط) -->
+    <a href="about.html" class="bento-item bento-tall bg-hayat reveal" style="--d:100ms">
+      <div class="bento-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-5h6v5"/></svg>
+      </div>
+      <div class="bento-content">
+        <div class="bento-text"><h3>آشنایی با حوزه</h3><span>معرفی و تاریخچه</span></div>
+      </div>
     </a>
     
-    <!-- خبرگزاری -->
-    <a href="https://farsnews.ir/Ismcj" target="_blank" rel="noopener" class="bento-item reveal" style="--d:200ms">
-      <div class="bento-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2-2v-9h4"/><path d="M18 14h-8M15 18h-5M10 6h8v4h-8V6Z"/></svg></div>
-      <div class="bento-content"><div class="bento-text"><h3>خبرگزاری</h3><span>اخبار و اطلاع‌رسانی</span></div></div>
+    <!-- خبرگزاری (عکس شهید) -->
+    <a href="https://farsnews.ir/Ismcj" target="_blank" rel="noopener" class="bento-item bg-shahid reveal" style="--d:200ms">
+      <div class="bento-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2-2v-9h4"/><path d="M18 14h-8M15 18h-5M10 6h8v4h-8V6Z"/></svg>
+      </div>
+      <div class="bento-content">
+        <div class="bento-text"><h3>خبرگزاری</h3><span>اخبار و اطلاع‌رسانی</span></div>
+      </div>
     </a>
     
-    <!-- نشریه -->
-    <a href="nashriyeh.html" class="bento-item bento-wide bento-magazine reveal" style="--d:300ms">
-      <div class="bento-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5Z"/><path d="M12 22V12M3 7l9 5 9-5"/></svg></div>
-      <div class="bento-content"><div class="bento-text"><h3>نشریه حوزه</h3><span>تبیان | نشریه علمی و اطلاع‌رسانی</span></div></div>
+    <!-- نشریه (عکس کلاس) -->
+    <a href="nashriyeh.html" class="bento-item bento-wide bg-kelas reveal" style="--d:300ms">
+      <div class="bento-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5Z"/><path d="M12 22V12M3 7l9 5 9-5"/></svg>
+      </div>
+      <div class="bento-content">
+        <div class="bento-text"><h3>نشریه حوزه</h3><span>تبیان | نشریه علمی</span></div>
+      </div>
     </a>
     
-    <!-- تصاویر -->
-    <a href="#gallery" class="bento-item reveal" style="--d:400ms">
-      <div class="bento-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div>
-      <div class="bento-content"><div class="bento-text"><h3>تصاویر</h3><span>فضا و فعالیت‌های حوزه</span></div></div>
+    <!-- تصاویر (عکس حیاط) -->
+    <a href="#gallery" class="bento-item bg-hayat reveal" style="--d:400ms">
+      <div class="bento-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+      </div>
+      <div class="bento-content">
+        <div class="bento-text"><h3>تصاویر</h3><span>گالری حوزه</span></div>
+      </div>
     </a>
     
-    <!-- پذیرش -->
-    <a href="https://paziresh.ismc.ir/" target="_blank" rel="noopener" class="bento-item reveal" style="--d:500ms">
-      <div class="bento-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
-      <div class="bento-content"><div class="bento-text"><h3>پذیرش</h3><span>ثبت‌نام و ورود به حوزه</span></div></div>
+    <!-- پذیرش (عکس شهید) -->
+    <a href="https://paziresh.ismc.ir/" target="_blank" rel="noopener" class="bento-item bg-shahid reveal" style="--d:500ms">
+      <div class="bento-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      </div>
+      <div class="bento-content">
+        <div class="bento-text"><h3>پذیرش</h3><span>ثبت‌نام طلاب</span></div>
+      </div>
     </a>
+    
   </div>
 </section>
+
 <!-- Magazine -->
 <section class="magazine-section" id="magazine">
   <div class="magazine-title section-header reveal"><h2>نشریه حوزه</h2><p>تبیان | نشریه علمی و اطلاع‌رسانی</p></div>
@@ -272,25 +321,21 @@ a{text-decoration:none;color:inherit}ul{list-style:none}
     </a>
   </div>
 </section>
+
 <!-- Gallery -->
 <section class="gallery-section" id="gallery">
   <div class="section-header reveal"><h2>فضای علم و فرهنگ</h2></div>
   <div class="gallery-grid">
-    <!-- تصویر ۱: کلاس درس (Kelas.jpg) -->
     <figure class="gallery-card reveal">
       <img src="Kelas.jpg" alt="کلاس درس" onerror="this.style.display='none'">
       <span class="image-placeholder">تصویر کلاس درس</span>
       <figcaption>کلاس درس</figcaption>
     </figure>
-    
-    <!-- تصویر ۲: حیاط حوزه (hayat.jpg) -->
     <figure class="gallery-card reveal">
       <img src="hayat.jpg" alt="حیاط حوزه" onerror="this.style.display='none'">
       <span class="image-placeholder">تصویر حیاط حوزه</span>
       <figcaption>حیاط حوزه</figcaption>
     </figure>
-    
-    <!-- تصویر ۳: مزار شهید گمنام (shahid.jpg) -->
     <figure class="gallery-card reveal">
       <img src="shahid.jpg" alt="مزار شهید گمنام" onerror="this.style.display='none'">
       <span class="image-placeholder">تصویر مزار شهید گمنام</span>
@@ -298,6 +343,7 @@ a{text-decoration:none;color:inherit}ul{list-style:none}
     </figure>
   </div>
 </section>
+
 <!-- Map -->
 <section class="map-section" id="contact">
   <div class="map-card reveal">
@@ -306,10 +352,11 @@ a{text-decoration:none;color:inherit}ul{list-style:none}
     <a href="https://balad.ir/search/حوزه%20علمیه%20امام%20صادق%20جیرفت" target="_blank" rel="noopener" class="btn btn-gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>مشاهده در نقشه بلد</a>
   </div>
 </section>
+
 <!-- Footer -->
 <footer class="footer">
   <div class="footer-content">
-    <div class="footer-logo"><div class="header-btn" style="cursor:default"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/><path d="M12 5V2"/></svg></div><b>حوزه علمیه امام صادق (ع)</b></div>
+    <div class="footer-logo"><div class="header-btn" style="cursor:default"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/><path d="M12 5V2"/></svg></div><b>حوزه علمیه امام صادق (ع)</b></div>
     <p class="footer-desc">پایگاه رسمی اطلاع‌رسانی حوزه علمیه امام صادق علیه‌السلام جیرفت؛ نشر معارف اهل بیت علیهم‌السلام و تربیت طلاب اندیشمند.</p>
     <div class="footer-links">
       <a href="index.html">خانه</a>
@@ -323,7 +370,9 @@ a{text-decoration:none;color:inherit}ul{list-style:none}
     <div class="footer-bottom">&copy; ۱۴۰۴ — تمامی حقوق برای حوزه علمیه امام صادق (ع) جیرفت محفوظ است.</div>
   </div>
 </footer>
+
 <button class="back-to-top" id="backToTop" aria-label="بازگشت به بالا"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
 <script>
 // 1. مدیریت لودینگ
 window.addEventListener('load',()=>{setTimeout(()=>{document.getElementById('preloader').classList.add('hide');document.querySelectorAll('.reveal').forEach(el=>{if(el.getBoundingClientRect().top<window.innerHeight)el.classList.add('in')})},800)});
